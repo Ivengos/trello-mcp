@@ -1,0 +1,19 @@
+{
+  "name": "mcp-trello",
+  "version": "2.0.0",
+  "description": "Full-featured Trello MCP server - cards, lists, labels, comments, checklists, search",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-mock.js",
+    "test:startup": "node test-start.js",
+    "test:mock": "node test-mock.js",
+    "test:integration": "node test-quick.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "axios": "^1.6.0",
+    "zod": "^3.25.76"
+  }
+}
